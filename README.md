@@ -8,7 +8,7 @@ Site estático (só HTML e CSS, sem nada para instalar).
 
 ## Antes de publicar, trocar estes campos em todos os arquivos
 
-- `Stillwater Apps`: nome fantasia / marca
+- `Stillwater Labs`: nome fantasia / marca
 - `[RAZÃO SOCIAL DO MEI]`: como está no cartão CNPJ
 - `[CNPJ]`
 - `[CIDADE / UF]`
