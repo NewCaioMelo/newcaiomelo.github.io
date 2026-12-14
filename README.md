@@ -12,8 +12,8 @@ Static site (plain HTML + CSS), published with GitHub Pages at https://newcaiome
 
 ## Still to fill in (search for brackets)
 
-- EN: `[LEGAL NAME]`, `[CNPJ]`, `[CITY, STATE]`, `[CONTACT EMAIL]`
-- PT: `[RAZÃO SOCIAL DO MEI]`, `[CNPJ]`, `[CIDADE / UF]`, `[E-MAIL DE CONTATO]`
+- EN: `[CONTACT EMAIL]`
+- PT: `[E-MAIL DE CONTATO]`
 
 After that, remove `<meta name="robots" content="noindex">` from the pages so Google can index them.
 When the app is on Google Play, replace `href="#"` on the "Google Play" buttons and remove the "coming soon" line.
