@@ -1,18 +1,19 @@
-# Site da empresa
+# Stillwater Labs website
 
-Site estático (só HTML e CSS, sem nada para instalar).
+Static site (plain HTML + CSS), published with GitHub Pages at https://newcaiomelo.github.io
 
-- `index.html`: página da empresa (início, aplicativos, contato e dados do MEI)
-- `so-contatos/index.html`: página do app Só Contatos
-- `so-contatos/privacidade.html`: política de privacidade (é este link que vai no Play Console)
+| Page | English (main) | Português |
+|---|---|---|
+| Home / Início | `/` | `/pt/` |
+| App | `/call-blocker/` (Contacts Only) | `/pt/call-blocker/` (Só Contatos) |
+| Privacy / Privacidade | `/call-blocker/privacy.html` | `/pt/call-blocker/privacidade.html` |
 
-## Antes de publicar, trocar estes campos em todos os arquivos
+`/so-contatos/` redirects to the Portuguese pages (old addresses).
 
-- `Stillwater Labs`: nome fantasia / marca
-- `[RAZÃO SOCIAL DO MEI]`: como está no cartão CNPJ
-- `[CNPJ]`
-- `[CIDADE / UF]`
-- `[E-MAIL DE CONTATO]`
+## Still to fill in (search for brackets)
 
-Quando o app estiver na Play Store, troque o `href="#"` do botão "Google Play" em
-`so-contatos/index.html` pelo link da loja e apague a linha "Em breve na Google Play".
+- EN: `[LEGAL NAME]`, `[CNPJ]`, `[CITY, STATE]`, `[CONTACT EMAIL]`
+- PT: `[RAZÃO SOCIAL DO MEI]`, `[CNPJ]`, `[CIDADE / UF]`, `[E-MAIL DE CONTATO]`
+
+After that, remove `<meta name="robots" content="noindex">` from the pages so Google can index them.
+When the app is on Google Play, replace `href="#"` on the "Google Play" buttons and remove the "coming soon" line.
