@@ -1,4 +1,4 @@
-# Stillwater Labs website
+# Veilworks website
 
 Static site (plain HTML + CSS), published with GitHub Pages at https://newcaiomelo.github.io
 
