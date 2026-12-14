@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://newcaiomelo.github.io/sitemap.xml

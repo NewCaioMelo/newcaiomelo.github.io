@@ -10,10 +10,8 @@ Static site (plain HTML + CSS), published with GitHub Pages at https://newcaiome
 
 `/so-contatos/` redirects to the Portuguese pages (old addresses).
 
-## Still to fill in (search for brackets)
+## Contact
 
-- EN: `[CONTACT EMAIL]`
-- PT: `[E-MAIL DE CONTATO]`
+hello.veilworks@gmail.com
 
-After that, remove `<meta name="robots" content="noindex">` from the pages so Google can index them.
 When the app is on Google Play, replace `href="#"` on the "Google Play" buttons and remove the "coming soon" line.
